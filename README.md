@@ -114,6 +114,7 @@ A curated list of software and tools I use and recommend.
 
 - [Forgejo](https://forgejo.org/) — Free, open-source, self-hosted Git forge with issues, pull requests, packages, and a GitHub Actions-compatible CI system (Forgejo Actions). Lightweight, community-governed, and developed under Codeberg e.V.
 - [GitButler](https://gitbutler.com/) — Git client built around virtual branches: work on several branches at once in one working directory, and move changes between them by dragging. Desktop app and CLI; source available.
+- [prek](https://prek.j178.dev/) — Free, open-source, Rust-based drop-in replacement for pre-commit. Runs the same `.pre-commit-config.yaml` hooks as a single binary with no Python dependency, and is faster, with parallel hook installation and shared toolchains.
 - [Renovate](https://docs.renovatebot.com/) — Free, open-source dependency update bot by Mend. Opens pull requests to keep packages, Docker images, CI actions, and lock files current, across GitHub, GitLab, Forgejo, and more, with fine-grained grouping and automerge rules.
 
 ---
