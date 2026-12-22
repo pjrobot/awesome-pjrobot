@@ -1,4 +1,15 @@
-# awesome-pjrobot
+<p align="center">
+  <img src="assets/icon.png" width="160" alt="">
+</p>
+
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+            srcset="assets/title-dark.svg">
+    <img src="assets/title-light.svg"
+         height="48" alt="awesome-pjrobot">
+  </picture>
+</h1>
 
 A curated list of software and tools I use and recommend.
 
